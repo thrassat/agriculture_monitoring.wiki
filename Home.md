@@ -5,6 +5,17 @@ L'application est accessible via [http://latep.appolo.fr:3000](http://latep.appo
 
 PS: le bug de connexion provient du droit en local -> il faut faire un `chmod 600` sur la clé
 
+Tout se lance tout seul !
+
+# Mise à jour code:
+
+```
+cd ~/code/agriculture_monitoring/
+git pull
+```
+
+
+
 # MONGO
 
 * pour connaître l'état: `sudo systemctl status mongod`
